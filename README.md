@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Fortune Cookie Simulator: Crack open virtual fortune cookies in your terminal — ASCII art included" width="100%"></p>
+
 <div align="center">
 
 # Fortune Cookie Simulator
@@ -60,12 +62,14 @@ python fortune_cookie_sim_v2.py
 
 - **Jan 2021** — Initial release: ASCII fortune cookie simulator with CSV-driven fortune list and interactive terminal prompts; screenshots added to repo
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
